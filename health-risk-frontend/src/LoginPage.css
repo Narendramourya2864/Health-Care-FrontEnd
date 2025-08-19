@@ -1,0 +1,264 @@
+/* LoginPage.css */
+.health-login-bg {
+  background: #f6faf9;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.health-login-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 34px rgba(60, 120, 200, 0.07);
+  display: flex;
+  width: 1000px;
+  max-width: 98vw;
+  min-height: 490px;
+  overflow: hidden;
+  margin: 38px auto;
+  border-bottom: 5px solid #8683ec;
+}
+
+.health-login-left {
+  flex: 1.2;
+  background: linear-gradient(112deg, #eaeaff 0%, #f6faf9 85%);
+  padding: 54px 44px 34px 54px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.health-login-title {
+  font-size: 2.2em;
+  font-weight: 400;
+  margin-bottom: 8px;
+  color: #323748;
+  letter-spacing: 1px;
+}
+
+.health-highlight {
+  color: #8683ec;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.health-login-desc {
+  font-size: 1.09em;
+  margin-bottom: 34px;
+  color: #8ba0b2;
+  max-width: 440px;
+  line-height: 1.65;
+}
+
+.health-illustration {
+  width: 338px;
+  max-width: 98%;
+  display: block;
+  margin-top: 18px;
+  margin-left: -10px;
+  animation: floatY 3.2s ease-in-out infinite alternate;
+}
+
+@keyframes floatY {
+  0% {
+    transform: translateY(0);
+    filter: drop-shadow(0 4px 12px #b8bbd8aa);
+  }
+  100% {
+    transform: translateY(-24px);
+    filter: drop-shadow(0 12px 32px #a7a8ff44);
+  }
+}
+
+.health-login-right {
+  flex: 1;
+  padding: 54px 44px 34px 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.health-form-title {
+  font-size: 1.30em;
+  font-weight: 700;
+  color: #3a4154;
+  letter-spacing: 1.2px;
+  margin-bottom: 10px;
+}
+
+.health-form-desc {
+  font-size: 1.04em;
+  color: #99a5ba;
+  margin-bottom: 23px;
+}
+
+.health-input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 17px;
+  border: 1.4px solid #e5eaf0;
+  background: #f8fafb;
+  border-radius: 8px;
+  font-size: 1.03em;
+  color: #232947;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.health-input:focus {
+  border-color: #8683ec;
+}
+
+.health-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.health-remember-row {
+  margin-bottom: 23px;
+}
+
+.health-remember-label {
+  font-size: 1em;
+  color: #8ba0b2;
+  display: flex;
+  align-items: center;
+}
+
+.health-checkbox {
+  margin-right: 7px;
+}
+
+.health-link {
+  color: #8683ec;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1em;
+  transition: text-decoration 0.18s;
+}
+
+.health-link:hover {
+  text-decoration: underline;
+}
+
+.health-btn-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 14px;
+}
+
+/* General button style (used for Login & Signup) */
+.health-btn {
+  width: 150px;
+  height: 45px;
+  font-size: 1em;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(134, 131, 236, 0.12);
+  transition: background 0.2s, color 0.2s, border 0.2s;
+  border: 2px solid #8683ec;
+  background-color: #9686ec;
+  color: #fff;
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  appearance: none;
+}
+
+.health-btn:focus {
+  outline: none;
+}
+
+.health-btn:hover {
+  background-color: #554fcc;
+  border-color: #554fcc;
+  color: #fff;
+}
+
+/* Align Login & Signup buttons side by side with spacing */
+.health-btn-row {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* "Forgot Password" link-styled button */
+.health-link {
+  font-size: 0.9em;
+  color: #554fcc;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+}
+
+.health-link:hover {
+  color: #9686ec;
+}
+
+
+/* Force signup link to look identical to button */
+.health-signup-btn {
+  display: inline-flex !important;
+  width: 150px !important;
+  height: 45px !important;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+}
+
+
+.health-contact {
+  color: #b8bbd8;
+  font-size: 0.97em;
+  margin-top: 24px;
+  text-align: center;
+  width: 100%;
+}
+
+@media (max-width: 950px) {
+  .health-login-card {
+    width: 99vw;
+    min-width: 0;
+  }
+
+  .health-illustration {
+    width: 220px;
+  }
+}
+
+@media (max-width: 820px) {
+  .health-login-card {
+    flex-direction: column;
+    min-width: 0;
+    width: 98vw;
+  }
+
+  .health-login-left,
+  .health-login-right {
+    width: 100%;
+    max-width: 440px;
+  }
+
+  .health-login-left {
+    padding: 34px 22px 18px 22px;
+    align-items: center;
+  }
+
+  .health-login-desc {
+    text-align: center;
+    max-width: 440px;
+  }
+}
